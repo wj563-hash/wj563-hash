@@ -18,14 +18,14 @@
 
 | 상담 품질 검증 | 약 90초 · 153원 | Vercel · Railway |
 | :---: | :---: | :---: |
-| FAQ·상품·약관·자료 밖 질문<br>4종 테스트 (팀) | 3페이지 PDF 강의 영상<br>생성 시간·비용 (팀) | 웹(Vercel)·서버 및 DB(Railway)<br>직접 배포 |
+| FAQ·상품·약관·자료 밖 질문<br>4종 테스트 | 3페이지 PDF 강의 영상<br>생성 시간·비용 | 웹(Vercel)·서버 및 DB(Railway)<br>직접 배포 |
 
 <br>
 
 ### 📂 Projects
 
 #### PROJECT-01 · 쇼핑라운지 AI 고객 상담원 고도화
-`2차 미니프로젝트` `5인` `Agent 설계·테스트` `2026.10.28–30` &nbsp; [![repo](https://img.shields.io/badge/repo-shoppinglounge--ai--agent-181717?style=flat-square&logo=github)](https://github.com/wj563-hash/shoppinglounge-ai-agent)
+`미니프로젝트` `5인` `Agent 설계·테스트` `2026.10.28–30` &nbsp; [![repo](https://img.shields.io/badge/repo-shoppinglounge--ai--agent-181717?style=flat-square&logo=github)](https://github.com/wj563-hash/shoppinglounge-ai-agent)
 
 - **문제**: FAQ 중심으로 상품·약관 문의 대응이 제한적이고, 상담 범위 밖 질문에 대한 통제가 미흡
 - **내 역할**: 상담 워크플로우 설계 · Agent 고도화 · 기능 테스트 · 상세설계서 작성
@@ -34,7 +34,7 @@
 - `LangChain` `LangGraph` `OpenAI` `ChromaDB` `Tavily` `SQLite` `Gradio`
 
 #### PROJECT-02 · 교육자료를 맞춤형 강의 영상으로 전환하는 AI 강사 Agent
-`3차 미니프로젝트` `6인` `Agent 구현·고도화·발표` `2026.11.09–11` &nbsp; [![repo](https://img.shields.io/badge/repo-ai--instructor--agent-181717?style=flat-square&logo=github)](https://github.com/wj563-hash/ai-instructor-agent)
+`미니프로젝트` `6인` `Agent 구현·고도화·발표` `2026.11.09–11` &nbsp; [![repo](https://img.shields.io/badge/repo-ai--instructor--agent-181717?style=flat-square&logo=github)](https://github.com/wj563-hash/ai-instructor-agent)
 
 - **문제**: 교육 담당자의 수작업 녹화·편집·자막 제작 부담, 발표자별 품질 편차
 - **내 역할**: AI Agent 구현·고도화 참여, 발표
@@ -43,7 +43,7 @@
 - `LangGraph` `OpenAI` `Tavily` `FFmpeg` `PyMuPDF` `Gradio` `LangSmith`
 
 #### PROJECT-03 · 작가의 산책: AI 표지 생성 창작 플랫폼
-`4·5차 미니프로젝트` `6인` `PM·기획` &nbsp; [![repo](https://img.shields.io/badge/repo-author--walk--pm-181717?style=flat-square&logo=github)](https://github.com/wj563-hash/author-walk-pm)
+`미니프로젝트` `6인` `PM·기획` &nbsp; [![repo](https://img.shields.io/badge/repo-author--walk--pm-181717?style=flat-square&logo=github)](https://github.com/wj563-hash/author-walk-pm)
 
 - **문제**: 창작자의 표지 제작 부담. 4차 프로토타입의 화면·용어·권한 기준과 로컬 배포 제약을 5차에서 서비스 구조로 개선
 - **내 역할**: 요구사항·기능 명세·IA·ERD·API 정의·README·발표·통합 이슈 추적·Vercel/Railway 배포
