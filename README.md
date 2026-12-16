@@ -2,7 +2,7 @@
 
 ## 박우준 · AI 서비스 기획자 / PM
 
-**사용자의 문제를 이해하고, 데이터와 AI 기술을 실행 가능한 서비스로 연결하는 기획자**
+**사용자의 문제를 이해하고, 데이터 기반의 판단과 AI 활용으로 실질적인 가치를 만드는 서비스 기획자**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://app.notion.com/p/438be1135d3d8177bbcdc5bb99253e74)
 [![KT AIVLE School](https://img.shields.io/badge/KT_AIVLE_School-10기-E4002B?style=flat-square)](#)
