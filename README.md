@@ -16,15 +16,17 @@
 세 가지 프로젝트를 통해 **문제 정의부터 서비스 기획·구현·검증·배포까지** 기획 역량을 확장했습니다.  
 문제를 기능과 정책으로 구체화하고, 품질 기준을 검증하며 개발팀과 함께 실행까지 연결합니다.
 
-| 상담 품질 검증 | 약 90초 · 153원 | BM 설계 · 서비스 기획 |
-| :---: | :---: | :---: |
-| FAQ·상품·약관 기반 RAG 검색<br>CRAG 관련성 평가 · Self-RAG 근거 검증 | GPT Script · TTS 음성 · FFmpeg 영상 자동 생성<br>LangGraph 파이프라인 · PyMuPDF PDF 분석 | 요구사항 정의·기능 명세·IA·ERD·API 명세 작성<br>Vercel · Cloudflare · Railway · PostgreSQL 배포 |
-
 | 프로젝트 | 내 역할 | PM 역량 |
 | --- | --- | --- |
 | 쇼핑라운지 AI 상담원 | 상담 흐름 설계 · 기능 테스트 · 문서화 | 사용자 요구 분석 및 서비스 정책 수립 |
 | AI 강사 Agent | Agent 구현·고도화 참여 및 발표 | 품질·시간·비용 서비스 실현 가능성 검증 |
 | 작가의 산책 | 6인 팀 PM · 기획 · 명세 · 이슈 추적 | 비즈니스 전략 수립 및 프로젝트 실행 관리 |
+
+| 상담 품질 검증 | 약 90초 · 153원 | BM 설계 · 서비스 기획 |
+| :---: | :---: | :---: |
+| FAQ·상품·약관 기반 RAG 검색<br>CRAG 관련성 평가 · Self-RAG 근거 검증 | GPT Script · TTS 음성 · FFmpeg 영상 자동 생성<br>LangGraph 파이프라인 · PyMuPDF PDF 분석 | 요구사항 정의·기능 명세·IA·ERD·API 명세 작성<br>Vercel · Cloudflare · Railway · PostgreSQL 배포 |
+
+
 
 <br>
 
